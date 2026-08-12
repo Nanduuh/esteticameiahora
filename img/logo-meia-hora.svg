@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Logo Meia Hora</title>
+  <rect width="512" height="512" fill="#c79a5f"/>
+  <rect x="166" y="104" width="180" height="180" rx="36" fill="none" stroke="#fff7ec" stroke-width="8"/>
+  <text x="256" y="236" text-anchor="middle" fill="#fff7ec" font-family="Georgia, 'Times New Roman', serif" font-size="116">M</text>
+  <text x="256" y="386" text-anchor="middle" fill="#fff7ec" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" letter-spacing="4">MEIA HORA</text>
+</svg>
